@@ -58,7 +58,7 @@ group :test do
   gem "selenium-webdriver"
 end
 
-gem "dotenv-rails", "~> 3.1", groups: [:development, :test]
+gem "dotenv-rails", "~> 3.2", groups: [:development, :test]
 
 gem "sidekiq", "~> 8.0"
 gem "sidekiq-cron", "~> 2.3"
